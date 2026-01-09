@@ -1,0 +1,557 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-01-08T23:47:12.019255",
+    "total_emails": 25,
+    "analysis_version": "Ultimate AI v1.0"
+  },
+  "emails": [
+    {
+      "id": "14421",
+      "subject": "Welcome to Microsoft Careers!",
+      "sender": "Microsoft  Careers <donotreply@email.careers.microsoft.com>",
+      "date": "Wed, 7 Jan 2026 18:48:14 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "positive",
+        "sentiment_score": 5,
+        "reasons": [],
+        "tags": [
+          "positive"
+        ],
+        "category": "🛒 E-commerce"
+      },
+      "body_preview": "<table align=center width=100%>\r\n            <tr>\r\n            <td> <head>\r\n    <!--[if mso]>\r\n    <style>\r\n      .segui { font-family:'Segoe UI', sans-serif !important; }\r\n    </style>\r\n    <![endif]-->\r\n  </head>\r\n<body style=\"margin:0; padding:0; background-color:#ffffff;\">\r\n  <center>\r\n\r\n    <!-"
+    },
+    {
+      "id": "14422",
+      "subject": "Thank you for your application!",
+      "sender": "Microsoft Careers <donotreply@email.careers.microsoft.com>",
+      "date": "Wed, 7 Jan 2026 18:53:04 +0000",
+      "analysis": {
+        "priority_level": "HIGH",
+        "priority_score": 23,
+        "urgency_score": 0,
+        "importance_score": 23,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [
+          "💼 Important: 'interview'",
+          "💼 Important: 'review'"
+        ],
+        "tags": [
+          "work"
+        ],
+        "category": "💼 Work & Business"
+      },
+      "body_preview": "<head>\r\n    <!--[if mso]>\r\n    <style>\r\n      .segui { font-family:'Segoe UI', sans-serif !important; }\r\n    </style>\r\n    <![endif]-->\r\n  </head>\r\n<body style=\"margin:0; padding:0; background-color:#ffffff;\">\r\n  <center>\r\n\r\n    <!-- Outer wrapper -->\r\n    <table width=\"100%\" border=\"0\" cellspacing="
+    },
+    {
+      "id": "14423",
+      "subject": "=?UTF-8?Q?_Annual_reminder_about_Google_Pay=E2=80=99s_Terms_of_Servi?=\r\n\t=?UTF-8?Q?ce=2C_Consumer_Policy_and_Privacy_Policy?=",
+      "sender": "Google Pay <googlepay-noreply@google.com>",
+      "date": "Wed, 07 Jan 2026 16:27:04 -0800",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 5,
+        "urgency_score": 0,
+        "importance_score": 5,
+        "sentiment": "positive",
+        "sentiment_score": 5,
+        "reasons": [
+          "👤 Sender: 'noreply'"
+        ],
+        "tags": [
+          "positive",
+          "system"
+        ],
+        "category": "🔒 Security & Auth"
+      },
+      "body_preview": "  We wish you a great 2026! As you know we’re constantly looking for ways to  \r\nimprove the Google Pay experience. This email is our annual reminder of the  \r\nterms of policies that help explain how you interact with the app and the  \r\nprotections in place for your privacy and security.\r\n\r\nThese ter"
+    },
+    {
+      "id": "14424",
+      "subject": "TG Daily: Qualcomm Summer Internship 2026 | eRaksha Hackathon 2026 | Top Open-Source Tools for 2026",
+      "sender": "TechGig Latest News <technews@techgig.com>",
+      "date": "08 Jan 2026 06:13:52 +0530",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "🛒 E-commerce"
+      },
+      "body_preview": "<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.0 Transitional//EN\" \"http://www.w3.org/TR/REC-html40/loose.dtd\">\r\n<html xmlns:str=\"http://exslt.org/strings\" xmlns:math=\"http://exslt.org/math\">\r\n          <head>\r\n            <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\r\n            <"
+    },
+    {
+      "id": "14425",
+      "subject": "We found something you might like",
+      "sender": "\"Amazon.in\" <store-news@amazon.in>",
+      "date": "Thu, 8 Jan 2026 01:36:11 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [
+          "promotional"
+        ],
+        "category": "📰 News & Media"
+      },
+      "body_preview": "\r\n  \r\nHow about another look? Keep shopping your recent finds on Amazon. https://www.amazon.in/hz/mobile/mission\r\n\r\n\r\n\r\n\r\nGoogle Pixel 7\r\n -53% ₹28,499.00 M.R.P.: ₹59,999.00\r\n            \r\nhttps://www.amazon.in/gp/product/B0BQCWQBQX/?ref_=cor_ci_mcx_mr_2p_0_lm\r\n\r\nGoogle Pixel\r\n -49% ₹38,999.00 M.R.P"
+    },
+    {
+      "id": "14426",
+      "subject": "Re: [OWASP/Nest] Add Language Filter to Projects Page (Issue #3177)",
+      "sender": "Sameer Sharma <notifications@github.com>",
+      "date": "Wed, 07 Jan 2026 19:10:10 -0800",
+      "analysis": {
+        "priority_level": "MEDIUM",
+        "priority_score": 16,
+        "urgency_score": 0,
+        "importance_score": 8,
+        "sentiment": "negative",
+        "sentiment_score": -5,
+        "reasons": [
+          "💼 Important: 'project'",
+          "⚠️ Issue: 'issue'"
+        ],
+        "tags": [
+          "problem",
+          "work"
+        ],
+        "category": "💼 Work & Business"
+      },
+      "body_preview": "sameersharmadev left a comment (OWASP/Nest#3177)\r\n\r\nHi @arkid15r ! Just a small nudge :D\r\nCould you please let me know the current status of this and whether it aligns with the project goals? I’m personally very eager to work on this, though I’m also looking at other good issues in parallel.\r\n\r\n-- \r"
+    },
+    {
+      "id": "14427",
+      "subject": "=?utf-8?B?4oK5Nyw5OTkgU2FsZTogU2tpbGwgdXAgd2l0aCBNaWNyb3NvZnQg?=\r\n\t=?utf-8?B?aW4gdGhlIG5ldyB5ZWFy?=",
+      "sender": "\"Coursera\" <Coursera@m.learn.coursera.org>",
+      "date": "Thu, 08 Jan 2026 03:10:52 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "👥 Personal"
+      },
+      "body_preview": "Master leading Microsoft tools like Copilot, 365, and Power BI\nbody, table, td, th, h1, h2, h3, div, span, strong, b, i, p, ul,\nol, li, a { font-family: Helvetica, sans-serif !important;} sup {\nfont-size: 100% !important; } .nudge-component-icon-column {\npadding-left: 12px !important; padding-right:"
+    },
+    {
+      "id": "14428",
+      "subject": "=?utf-8?B?VHVybiBFeHBlcmllbmNlIGludG8gQUkgRXhwZXJ0aXNlIGluIDEx?=\r\n\t=?utf-8?B?IE1vbnRocyB8IElIRkMsIFRJSCBvZiBJSVQgRGVsaGkg4oCTIEFJLCBNTCAm?=\r\n\t=?utf-8?B?IEludGVsbGlnZW50IEF1dG9tYXRpb24=?=",
+      "sender": "\"Simplilearn\" <updates@simplilearnmailer.com>",
+      "date": "Thu, 08 Jan 2026 04:33:19 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "📰 News & Media"
+      },
+      "body_preview": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"><html dir=\"ltr\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"><head><meta charset=\"UTF-8\"><meta content=\"width=device-width, ini"
+    },
+    {
+      "id": "14429",
+      "subject": "Ankit_Kumar104, Join LeetCode Contest and get ready for interview prep!",
+      "sender": "LeetCode <no-reply@leetcode.com>",
+      "date": "Thu, 8 Jan 2026 05:09:50 +0000",
+      "analysis": {
+        "priority_level": "MEDIUM",
+        "priority_score": 15,
+        "urgency_score": 0,
+        "importance_score": 15,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [
+          "💼 Important: 'interview'"
+        ],
+        "tags": [
+          "work"
+        ],
+        "category": "💼 Job & Career"
+      },
+      "body_preview": "No content"
+    },
+    {
+      "id": "14430",
+      "subject": "Product Education & Tutorial Specialist (Internship) @ Audentify Digital",
+      "sender": "\"Indeed\" <donotreply@match.indeed.com>",
+      "date": "Thu, 08 Jan 2026 05:35:59 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [
+          "promotional"
+        ],
+        "category": "💼 Job & Career"
+      },
+      "body_preview": "We thought this job for a Product Education & Tutorial Specialist (Internship) at Audentify Digital in Remote paying ₹9,000 - ₹18,000 a month would be a good fit. Check out the job at https://cts.indeed.com/v3/H4sIAAAAAAAA_12Qz2-bMACF_xekcRoNxoAhEpqgsJQVkpA0S5tLBeaHwRgzz9AlVf_3sUsPOz3pe3qH970rk7JWiJ"
+    },
+    {
+      "id": "14431",
+      "subject": "=?utf-8?q?Microsoft_is_hiring_for_the_role_of_Software_Engineering_Intern!?=",
+      "sender": "Jia from Unstop <noreply@dare2compete.news>",
+      "date": "Thu, 8 Jan 2026 05:37:49 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 5,
+        "urgency_score": 0,
+        "importance_score": 5,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [
+          "👤 Sender: 'noreply'"
+        ],
+        "tags": [
+          "system"
+        ],
+        "category": "📰 News & Media"
+      },
+      "body_preview": "No content"
+    },
+    {
+      "id": "14432",
+      "subject": "Verify email address for Discord",
+      "sender": "Discord <noreply@discord.com>",
+      "date": "Thu, 08 Jan 2026 05:46:45 +0000 (UTC)",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 5,
+        "urgency_score": 0,
+        "importance_score": 5,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [
+          "👤 Sender: 'noreply'"
+        ],
+        "tags": [
+          "system"
+        ],
+        "category": "🏦 Financial"
+      },
+      "body_preview": " Hey ankit_94329,\r\n\r\nThanks for registering for an account on Discord! Before we get started, we just need to confirm that this is you. Click below to verify your email address:\r\n\r\nVerify Email: https://click.discord.com/ls/click?upn=u001.a0NJ38DJJG1sulNx5wS1jq2Trm-2FND-2F8pNqpHdomuLLZSGXZqUjWjS0gkJ"
+    },
+    {
+      "id": "14433",
+      "subject": "=?utf-8?B?QVNVUyBQcm9BcnQgUEEyNDdDViDigJMgRGVzaWduZWQgZm9yIENyZWF0b3Jz?=",
+      "sender": "\"=?utf-8?B?QVNVUyBJbmRpYQ==?=\"<noreply@nedm.asus.com>",
+      "date": "Thu, 8 Jan 2026 14:26:17 +0800",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 5,
+        "urgency_score": 0,
+        "importance_score": 5,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [
+          "👤 Sender: 'noreply'"
+        ],
+        "tags": [
+          "system"
+        ],
+        "category": "📄 General"
+      },
+      "body_preview": "\r\nASUS ProArt Display PA247CV delivers studio-grade color accuracy for creative\r\n\r\nHaving trouble reading this EDM? Click here to see it in your browser.\r\nThis is an automatically generated e-mail. Please do not reply to this email.\r\n\r\nHi, itx.ankit.kr\r\n\r\n \r\n\r\n🎨 Create with Confidence. Save More\r\n\r\n"
+    },
+    {
+      "id": "14434",
+      "subject": "Ankit, these HTML, Web Development,\r\n and PHP projects and contests might interest you",
+      "sender": "Freelancer.com <noreply@notifications.freelancer.com>",
+      "date": "Thu, 08 Jan 2026 01:33:15 -0500",
+      "analysis": {
+        "priority_level": "CRITICAL",
+        "priority_score": 43,
+        "urgency_score": 25,
+        "importance_score": 23,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [
+          "🚨 Urgent: 'critical'",
+          "💼 Important: 'project'",
+          "💼 Important: 'payment'",
+          "👤 Sender: 'noreply'"
+        ],
+        "tags": [
+          "urgent",
+          "system",
+          "promotional",
+          "work"
+        ],
+        "category": "💼 Work & Business"
+      },
+      "body_preview": "\r\n\r\n(https://www.freelancer.com/)\r\n\r\nHi Ankit,\r\n\r\nHere are the latest projects and contests matching your skills. Updating your profile and skills can make these recommendations even more relevant for you.\r\n\r\n========\r\nProjects\r\n========\r\n\r\nShopify Template replacement\r\nBudget: ₹1805 - ₹15045 INR\r\nS"
+    },
+    {
+      "id": "14435",
+      "subject": "Wow Your Visitors With Formspree",
+      "sender": "Cole <cole@formspree.io>",
+      "date": "Thu, 08 Jan 2026 10:20:55 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 3,
+        "urgency_score": 0,
+        "importance_score": 8,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [
+          "💼 Important: 'project'"
+        ],
+        "tags": [
+          "promotional",
+          "work"
+        ],
+        "category": "💼 Work & Business"
+      },
+      "body_preview": "Hi Ankit, 👋\r\nFor personal sites or side projects, forms can be a hidden pain point. They're simple to setup, but when they break, drop leads, or create busywork, you're the one who takes the hit. That's why so many individuals trust Formspree to give them reliable forms that just work.\r\n\r\nHere's why"
+    },
+    {
+      "id": "14436",
+      "subject": "Parent Relationship & Support Manager at JUNIOR CUBE ASSOCIATION and 1 more counselor job in Thane, Maharashtra for you!",
+      "sender": "\"Indeed\" <alert@indeed.com>",
+      "date": "Thu, 08 Jan 2026 10:41:13 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "📱 Social Media"
+      },
+      "body_preview": "Indeed Job Alert\n2 new counselor vacancies in Thane, Maharashtra\n\nJobs 1-0 of 2 new jobs\nSee matching results on Indeed: https://in.indeed.com/jobs?q=counselor&hl=en&from=ja&l=Thane%2C+Maharashtra&radius=25&alid=66a1cac1ee167560ea6ef9cb&tmtk=1jeej4958g7r4800&utm_campaign=job_alerts&utm_medium=email&"
+    },
+    {
+      "id": "14437",
+      "subject": "TG Prime: American Express Is Hiring | EY TechOps Roles 2026 | Gen Z Skill Playbook",
+      "sender": "TechGig Latest News <technews@techgig.com>",
+      "date": "08 Jan 2026 16:17:10 +0530",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 8,
+        "urgency_score": 0,
+        "importance_score": 8,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [
+          "💼 Important: 'review'"
+        ],
+        "tags": [
+          "work"
+        ],
+        "category": "🛒 E-commerce"
+      },
+      "body_preview": "<!DOCTYPE html>\r\n<html xmlns:str=\"http://exslt.org/strings\" xmlns:math=\"http://exslt.org/math\">\r\n\r\n<head>\r\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\r\n\t<meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\">\r\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; "
+    },
+    {
+      "id": "14438",
+      "subject": "=?UTF-8?Q?=E2=9A=A1_Big_News_Today:_Sports,_World,_India?=",
+      "sender": "=?UTF-8?B?SGluZHVzdGFuIFRpbWVz?= <alerts@marketing.hindustantimes.com>",
+      "date": "Thu, 08 Jan 2026 17:33:44 +0530",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "💼 Work & Business"
+      },
+      "body_preview": "Hindustan Times Fallback\r\n    \r\n    \r\n\r\n  \r\n  \r\n    \r\n\r\n    \r\n    \r\n      \r\n\r\n        \r\n          \r\n            \r\n            \r\n              \r\n                \r\n                  \r\n\r\n                \r\n                \r\n              \r\n\r\n            \r\n            \r\n              \r\n                \r\n"
+    },
+    {
+      "id": "14439",
+      "subject": "Update: Your wanted poster is here",
+      "sender": "Internshala Trainings <jos@mail.internshala.com>",
+      "date": "Thu, 08 Jan 2026 12:44:21 +0000 (UTC)",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "🛒 E-commerce"
+      },
+      "body_preview": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n\r\n<html lang=\"en\"><head><meta name=\"x-apple-disable-message-reformatting\"/><meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\"/><meta content=\"text/html; charset=utf-8\" http-eq"
+    },
+    {
+      "id": "14440",
+      "subject": "3 Launches: Rapid Advanced Editing, Gemini 3 Pro, Enterprise Roles",
+      "sender": "Roboflow <hello@roboflow.com>",
+      "date": "Thu, 08 Jan 2026 14:07:23 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "📰 News & Media"
+      },
+      "body_preview": "( https://roboflow.com/?utm_campaign=Newsletter+-+1%2F8%2F2026+-+%5Brapid+annotation%5D&utm_content=Newsletter+-+1%2F8%2F2026+-+%5Brapid+annotation%5D&utm_medium=email_action&utm_source=email )AI labeling with advanced human-in-the-loop control\r\n\r\n( https://blog.roboflow.com/roboflow-rapid-full-anno"
+    },
+    {
+      "id": "14441",
+      "subject": "Start the new year right.",
+      "sender": "\"Dell Member Programs\" <Dell_Technologies@americas.comm.dell.com>",
+      "date": "Thu, 08 Jan 2026 09:38:00 -0600",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "🛒 E-commerce"
+      },
+      "body_preview": "<!DOCTYPE html>\r\n<html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\">\r\n<head>\r\n    <meta charset=\"utf-8\">\r\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n    <meta name=\"viewport\" content=\"width=de"
+    },
+    {
+      "id": "14442",
+      "subject": "[GitHub] A third-party OAuth application has been added to your\r\n account",
+      "sender": "GitHub <noreply@github.com>",
+      "date": "Thu, 08 Jan 2026 08:26:11 -0800",
+      "analysis": {
+        "priority_level": "MEDIUM",
+        "priority_score": 13,
+        "urgency_score": 0,
+        "importance_score": 5,
+        "sentiment": "negative",
+        "sentiment_score": -5,
+        "reasons": [
+          "👤 Sender: 'noreply'",
+          "⚠️ Issue: 'problem'"
+        ],
+        "tags": [
+          "problem",
+          "system"
+        ],
+        "category": "🔒 Security & Auth"
+      },
+      "body_preview": "Hey ankitkr104!\r\n\r\nA third-party OAuth application (Neon Console) with user:email scopes was recently authorized to access your account.\r\nVisit https://github.com/settings/connections/applications/08cb4f3eb1c9976a92ee for more information.\r\n\r\nTo see this and other security events for your account, v"
+    },
+    {
+      "id": "14443",
+      "subject": "Job recommendations for you | foundit (Monster)",
+      "sender": "Pooja from foundit <jobmessenger@monsterindia.com>",
+      "date": "Thu, 8 Jan 2026 22:31:03 +0530 (IST)",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "💼 Job & Career"
+      },
+      "body_preview": "No content"
+    },
+    {
+      "id": "14444",
+      "subject": "Security alert",
+      "sender": "Google <no-reply@accounts.google.com>",
+      "date": "Thu, 08 Jan 2026 17:23:51 GMT",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [],
+        "category": "🔒 Security & Auth"
+      },
+      "body_preview": "[image: Google]\r\nApp password created to sign in to your account\r\n\r\n\r\nitx.ankit.kr@gmail.com\r\nIf you didn't generate this password for PythonIMAP, someone else might be\r\nusing your account. Check and secure your account now.\r\nCheck activity\r\n<https://accounts.google.com/AccountChooser?Email=itx.anki"
+    },
+    {
+      "id": "14445",
+      "subject": "Workplace Background, Unknown Picture and more ideas to search for",
+      "sender": "Pinterest <recommendations@discover.pinterest.com>",
+      "date": "Thu, 08 Jan 2026 17:49:18 +0000",
+      "analysis": {
+        "priority_level": "LOW",
+        "priority_score": 0,
+        "urgency_score": 0,
+        "importance_score": 0,
+        "sentiment": "neutral",
+        "sentiment_score": 0,
+        "reasons": [],
+        "tags": [
+          "promotional"
+        ],
+        "category": "🎯 Marketing"
+      },
+      "body_preview": "\r\n\r\n\r\nPinterest\r\n\r\n651 Brannan Street, San Francisco, CA, 94107\r\n\r\n    Help Centre: https://www.pinterest.com/email/click/?user_id=OTQ3MTYzNTAyNzg5ODUxMDA4&od=dD01ZTcwYWM3YzRhNjc0NTk1YjZlOWI3NGFjNDY3ZGRkNyZjPVJFQ09NTUVOREVEX1NFQVJDSEVTJnM9NWU3MGFjN2M0YTY3NDU5NWI2ZTliNzRhYzQ2N2RkZDcmbj1jNDAzNDBjMjBhY"
+    }
+  ],
+  "summary": {
+    "priority_distribution": {
+      "CRITICAL": 1,
+      "HIGH": 1,
+      "MEDIUM": 3,
+      "LOW": 20
+    },
+    "category_distribution": {
+      "🛒 E-commerce": 5,
+      "💼 Work & Business": 5,
+      "🔒 Security & Auth": 3,
+      "📰 News & Media": 4,
+      "👥 Personal": 1,
+      "💼 Job & Career": 3,
+      "🏦 Financial": 1,
+      "📄 General": 1,
+      "📱 Social Media": 1,
+      "🎯 Marketing": 1
+    },
+    "sentiment_distribution": {
+      "positive": 2,
+      "negative": 2,
+      "neutral": 21
+    },
+    "tag_distribution": {
+      "positive": 2,
+      "work": 6,
+      "system": 6,
+      "promotional": 5,
+      "problem": 2,
+      "urgent": 1
+    }
+  }
+}
